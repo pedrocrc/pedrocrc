@@ -1,34 +1,55 @@
-# Hello, I'm Pedro Célestin
-<a href="https://www.linkedin.com/in/pedrocrc/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# Pedro Célestin
 
-I have over 10 years of experience working in Information Technology. Currently, I work as the Principal Software Reliability Engineer at CLDF, where I lead several projects focusing on improving the digital services' reliability and cost-effectiveness. In all my work, I always focus on creating reliable digital products and services that make a positive impact on people's lives.
+**Head of Platforms & Infrastructure | AI/GPU & Kubernetes Architecture | CNCF Ambassador & Golden Kubestronaut**
 
-At CLDF I led the migration of the existing IT architecture into a cloud-native environment, optimizing resource utilization and achieving a cost reduction of 20% while improving scalability. The same project also included the implementation of Site Reliability Engineering - SRE practices, automated monitoring and alerting systems and evolution of incident management processes. This resulted in improvement of compliance with security and governance standards and an increase of 5% of systems availability. Such project was possible thanks to great tools such as Kubernetes, Jenkins CI, Git, GitOps, Prometheus, Grafana, Thanos, Alertmanager, Terraform and Ansible.
+<p>
+  <a href="https://www.linkedin.com/in/pedrocrc/"><img src="https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@pedrocrc"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:pedrocrc@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Also at CLDF, I've teamed with DevOps Engineers to establish a reliable corporate logs architecture based on OpenTelemetry, Apache Kafka and ElasticSearch, resulting in reducing log losses by 100%.
+I lead infrastructure, platform architecture, and site reliability at scale, working from bare-metal hardware and storage fabrics up through Kubernetes, observability, data platforms, and AI compute.
 
-With a strong belief in prioritizing vendor-agnostic solutions, I've always prioritized the usage of open standards, while using several resources from public cloud vendors, balancing flexibility and cost-effectiveness when making architectural decisions.
+Over 12 years across legislative government infrastructure (CLDF) and Tier-1 banking (Banco do Brasil), my work has centered on architecture decisions, technical governance, and engineering management rather than product feature coding. I step in where platforms hit hard operational ceilings: migrating legacy estates off proprietary bottlenecks, consolidating fragmented observability, sizing multi-GPU clusters, and building reliable platforms under compliance pressure.
 
-I also mentor and coach startup founders and entrepreneurs on digital transformation, customer experience, service design, lean startup, and agile methodologies, with the aim of helping them achieve their goals and grow their businesses.
+---
 
-Competencies: Site Reliability Engineering - SRE, Kubernetes, Amazon Web Services, Google Cloud Platform, Golang, Security, CI/CD
+## Core Architecture & Platform Focus
 
-## Objective
+- **AI Compute & Agent Platforms:** On-premises multi-GPU Kubernetes inference (`vLLM`, `KServe`, `FP8` quantization, Tensor Parallelism, CUDA graphs, OTLP token-latency tracing) and air-gapped agent infrastructure (`agentgateway` MCP routing, `kagent`, `gVisor`/`SPIFFE` sandboxing, OCI-packaged skills).
+- **Kubernetes, Edge & Developer Platforms:** Multi-cluster bare-metal and hybrid Kubernetes (`VKS`, custom Carvel `Cilium` eBPF packaging, `Gateway API` + `kgateway`/`Envoy` migrated off legacy Istio, `Kyverno` CEL guardrails), GitOps (`Argo CD`, `Kargo`, `Crossplane`), event-driven scaling (`KEDA`, `Knative`), and `Backstage` IDP (`100%` TechDocs coverage).
+- **Core Datacenter, Storage & Security:** `Dell PowerEdge`, `VMware vSphere` (`VCHA`), `Pure Storage FlashArray` (`NVMe-oFC 32/64 Gb/s`, `ActiveDR` NAS), `NetApp StorageGRID`, `Veritas Flex 5260` WORM backup, `25GbE`-to-`100GbE` LACP fabrics, `FortiSwitch`/`FortiGate` HA, `BeyondTrust` PAM, `Smallstep` PKI, and Zero-Trust mTLS / `802.1X` EAP-TLS.
+- **Observability, SRE & Data:** `OpenTelemetry`, `Kafka` mTLS, `Elastic Enterprise`, `Prometheus`, `Thanos`, `Grafana`, SLO-driven autonomous capacity loops, `80+` blameless postmortems, `42` ADR series, and `Trino` / `Apache Iceberg` / `Polaris`-`Gravitino` / `Apache NiFi` lakehouse architecture.
+- **Cloud & Governance:** `AWS Control Tower` Landing Zone (`SCIM`/`ABAC`), `GCP`, `Terraform`, `Ansible`, and FinOps governance.
 
-My journey in IT has led me to develop a passion for changing people's lifes through innovation and technology, and I am eager to keep growing into tech to generate a bigger impact each day.
+---
 
-## Skills
+## KubeCon Talks & Technical Writing
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| Site Reliability Engineering, Observability, Monitoring, Data Engineering, Prometheus, OpenTelemetry, Apache Kafka          | https://github.com/pedrocrc/observability-architecture/ |
-| Observability, Monitoring, Prometheus, Go Lang, Kubernetes, Containers | https://github.com/pedrocrc/unity2promgo | |
+| Format | Title |
+| :--- | :--- |
+| **KubeCon NA 2026 (YouTube)** | [Automated Resource Allocation Driven by Service Level Objectives](https://www.youtube.com/watch?v=6FzTYfz2Dx4) |
+| **KubeCon NA 2025 (YouTube)** | [Integrating Data Center Observability Into Cloud Native Environment](https://www.youtube.com/watch?v=TsNfSKppiPU) |
+| **Medium Essay (2026)** | [Why Raw LLMs Fail at Capacity Planning (And How GitOps Fixes It)](https://medium.com/@pedrocrc/why-raw-llms-fail-at-capacity-planning-and-how-gitops-fixes-it-8064f5be1785) |
+| **Medium Essay (2025)** | [Integrating data center observability into cloud-native environment](https://medium.com/@pedrocrc/integrating-data-center-observability-into-cloud-native-environment-c9bdd3b4156d) |
+| **Medium Essay** | [Companies shall no longer ignore SRE](https://medium.com/@pedrocrc/companies-shall-no-longer-ignore-sre-164ea90f5593) |
+| **Medium Essay** | [Reliability management is about embracing the infinite game](https://medium.com/@pedrocrc/reliability-management-is-about-embracing-the-infinite-game-65676a08dcba) |
 
-## Published Articles
+---
 
-| Title |
-|-------|
-| [Why Raw LLMs Fail at Capacity Planning (And How GitOps Fixes It)](https://medium.com/@pedrocrc/why-raw-llms-fail-at-capacity-planning-and-how-gitops-fixes-it-8064f5be1785) |
-| [Integrating data center observability into cloud-native environment](https://medium.com/@pedrocrc/integrating-data-center-observability-into-cloud-native-environment-c9bdd3b4156d) |
-| [Companies shall no longer ignore SRE](https://medium.com/@pedrocrc/companies-shall-no-longer-ignore-sre-164ea90f5593) |
-| [Reliability management is about embracing the infinite game](https://medium.com/@pedrocrc/reliability-management-is-about-embracing-the-infinite-game-65676a08dcba) |
+## Selected Public Repositories
+
+| Repository | Focus |
+| :--- | :--- |
+| [platform-laboratory-001](https://github.com/pedrocrc/platform-laboratory-001) | Declarative Kubernetes lab (`Argo CD`, `Backstage`, `Cilium` Gateway, `Kyverno`, `OpenTelemetry`, `ECK`, `cert-manager`) |
+| [observability-architecture](https://github.com/pedrocrc/observability-architecture) | Enterprise hardware-to-Kubernetes observability reference blueprints |
+| [unity2promgo](https://github.com/pedrocrc/unity2promgo) | Prometheus exporter for Dell EMC Unity storage telemetry in Go |
+
+---
+
+## Community & Credentials
+
+- **CNCF Ambassador**, **Golden Kubestronaut** (`15` CNCF certifications), and **Cloud Native Brasilia Organizer**
+- **Official CNCF Exam Contributor** (`OTCA` OpenTelemetry Certified Associate and Platform Engineering)
+- **36+ cloud and Linux certifications:** `10x AWS` (including SA Pro & DevOps Pro), `6x GCP Professional`, `Terraform Associate`, `LFCS`
+- **Education:** B.Sc. Computer Science (UnB), LL.B. Law (UniCEUB), MBA (FDC), Executive Education (Cornell Tech)
